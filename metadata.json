@@ -1,0 +1,6 @@
+{
+  "name": "SRM AI Engg. — 9 Subject Centres",
+  "description": "Nine subject centres, 14 dimension-checked formulas, 50 model papers, and an exam-date revision planner for engineering students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
